@@ -1,0 +1,8 @@
+# Local trials and archived drafts
+/evaluations/
+/SCENARIOS.md
+
+# Local files
+__pycache__/
+*.py[cod]
+.DS_Store
